@@ -34,7 +34,7 @@
   "repositories": [
     {
       "type": "git",
-      "url": "git@github.com:flash-global/entities.git"
+      "url": "https://github.com/flash-global/entities.git"
     }
   ],
   "autoload": {
